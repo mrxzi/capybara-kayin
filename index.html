@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KAYIN</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <main class="viewport">
+    <div class="stage-wrap">
+      <canvas id="stage" width="791" height="1030" aria-label="ASCII Capybara animation"></canvas>
+      <div id="loading" class="loading-overlay">
+        <div class="spinner" aria-hidden="true"></div>
+        <p class="loading-title">KAYIN</p>
+        <p id="loading-text" class="loading-text">Initializing WebAssembly Python...</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+
+</html>

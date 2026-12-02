@@ -1,0 +1,6 @@
+__pycache__/
+*.png
+preview.gif
+reel.mp4
+requirements.txt
+.git/
