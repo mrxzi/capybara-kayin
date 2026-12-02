@@ -16,9 +16,12 @@ async function init() {
     await pyodide.loadPackage("numpy");
 
     self.postMessage({ type: "status", stage: "capybara", message: "Building capybara 3D point cloud..." });
-    const resp = await fetch("./capybara.py");
+    let resp = await fetch("./capybara.txt");
     if (!resp.ok) {
-      throw new Error(`Failed to fetch capybara.py (${resp.status})`);
+      resp = await fetch("./capybara.py");
+    }
+    if (!resp.ok) {
+      throw new Error(`Failed to fetch capybara source (${resp.status})`);
     }
     const source = await resp.text();
     pyodide.FS.writeFile("/capybara.py", source, { encoding: "utf8" });

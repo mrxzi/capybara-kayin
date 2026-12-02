@@ -1,9 +1,12 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "node build.mjs",
+  "outputDirectory": "dist",
   "cleanUrls": true,
   "headers": [
     {
-      "source": "/capybara.py",
+      "source": "/capybara.txt",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=3600" }
       ]

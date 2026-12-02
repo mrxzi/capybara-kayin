@@ -1,5 +1,6 @@
 __pycache__/
 *.png
+dist/
 preview.gif
 reel.mp4
 requirements.txt
